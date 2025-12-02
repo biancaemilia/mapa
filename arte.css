@@ -1,0 +1,15 @@
+figcaption{
+text-align: center;
+}
+h1{
+text-align: center;
+}
+p{
+text-align: justify;
+}
+button{
+background-color: rgb(236, 205, 166);
+border: 0;
+border-radius: 20px;
+padding: 1% 3%;
+}
